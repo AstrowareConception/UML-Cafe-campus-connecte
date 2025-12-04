@@ -2,7 +2,7 @@
 
 L’Université souhaite moderniser la gestion de son espace de coworking, **Café Campus Connecté**, un lieu où les étudiants peuvent réserver des salles, commander des boissons et participer à des événements (ateliers, clubs, révisions collectives).
 
-Tu dois modéliser une partie du système d’information à partir de l’expression de besoins suivante.
+Vous devez modéliser une partie du système d’information à partir de l’expression de besoins suivante.
 
 ---
 
@@ -42,7 +42,7 @@ Le Café Campus Connecté propose trois services principaux :
 
 # 🎯 **Travail demandé**
 
-Vous allez étudiants doivent produire **4 diagrammes**, chacun centré sur une seule fonctionnalité choisie parmi les trois.
+Vous allez devoir produire **4 diagrammes**, chacun centré sur une seule fonctionnalité choisie parmi les trois.
 
 Ci-dessous la **consigne pédagogique complète** :
 
